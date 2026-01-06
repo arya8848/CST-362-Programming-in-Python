@@ -1,0 +1,7 @@
+#11. Print the fibonacci series
+n = int(input("Enter terms: "))
+a, b = 0, 1
+
+for i in range(n):
+    print(a)
+    a, b = b, a + b
